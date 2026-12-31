@@ -21,6 +21,7 @@ fun KojaProcessor.generateInitializer() {
 		appendLine("  init {")
 		if (isTest) {
 			val mainObjectName = "KojaInitializer_${moduleId!!.removeSuffix("_test")}"
+			appendLine("    @Suppress(\"RETURN_VALUE_NOT_USED\")")
 			appendLine("    $mainObjectName.toString()")
 		}
 		generatedMetasFqs

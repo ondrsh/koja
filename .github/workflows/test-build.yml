@@ -57,7 +57,7 @@ jobs:
           echo "Available targets on this host:"
           echo "  - JVM"
           echo "  - JavaScript (Browser & Node.js)"
-          echo "  - Apple: macosX64, macosArm64, iosArm64, iosX64, iosSimulatorArm64"
+          echo "  - Apple: macosArm64, iosArm64, iosX64, iosSimulatorArm64"
           echo "  - Windows: mingwX64 (via cross-compilation)"
           echo ""
           ./gradlew build --no-daemon --stacktrace --parallel --build-cache

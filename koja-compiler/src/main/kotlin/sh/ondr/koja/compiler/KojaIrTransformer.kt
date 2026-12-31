@@ -3,7 +3,6 @@ package sh.ondr.koja.compiler
 import org.jetbrains.kotlin.backend.common.extensions.IrPluginContext
 import org.jetbrains.kotlin.backend.common.lower.DeclarationIrBuilder
 import org.jetbrains.kotlin.backend.common.lower.irBlock
-import org.jetbrains.kotlin.cli.common.messages.MessageCollector
 import org.jetbrains.kotlin.ir.IrStatement
 import org.jetbrains.kotlin.ir.builders.irGetObject
 import org.jetbrains.kotlin.ir.declarations.IrSimpleFunction
@@ -25,7 +24,6 @@ import org.jetbrains.kotlin.name.FqName
 class KojaIrTransformer(
 	moduleName: String,
 	private val pluginContext: IrPluginContext,
-	private val logger: MessageCollector,
 ) : IrElementTransformerVoid() {
 	val moduleId = moduleName
 		.replace(
